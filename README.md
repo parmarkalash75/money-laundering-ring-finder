@@ -2,6 +2,8 @@
 
 Ranks bank accounts by how suspicious a day's activity looks, then grows each flagged account into the group of accounts it seems to be moving money with. Built and tested on IBM's **simulated** payment data, not on real bank data.
 
+**[Open the live dashboard](https://money-laundering-ring-finder-3entmyzxvsk2xjfhswvce7.streamlit.app/)** (it may take a minute to wake up)
+
 ## Final test results
 Two tests on days the model had never seen. Each was scored once. Numbers are averages per day over five random training samples.
 
