@@ -39,8 +39,8 @@ elif page=='Team size':
     a.metric('Laundering accounts found',f'{x:.0f} of {tot}');b.metric('Share of checks that were right',f'{x/k:.0%}');c.metric('Found without the network',f'{y:.0f}')
     st.line_chart(pl.DataFrame({'Accounts checked':K,'With network':[v/tot*100 for v in C[f'case_focus_{kind}_{day}']],'Without network':[v/tot*100 for v in C[f'simple_{kind}_{day}']]}),x='Accounts checked',y=['With network','Without network'],y_label='Laundering accounts found (%)')
     st.write('**What it costs.** These two numbers are assumptions. Change them to fit your team.')
-    u,v=st.columns(2);cost=u.number_input('Cost of one check (US dollars)',1,1000,30);val=v.number_input('Value of finding one laundering account (US dollars)',1,100000,500)
-    net=[C[f'case_focus_{kind}_{day}'][j]*val-K[j]*cost for j in range(len(K))];j=max(range(len(K)),key=net.__getitem__);st.write(f'With these assumptions, the best list size on this day is about **{K[j]:,} accounts**, and checking {k:,} is worth {money(net[i])} after costs.'.replace('$','\\$'))
+    u,v=st.columns(2);cost=u.number_input('Cost of one check (Indian rupees)',1,100000,324);val=v.number_input('Value of finding one laundering account (Indian rupees)',1,10000000,2500)
+    net=[C[f'case_focus_{kind}_{day}'][j]*val-K[j]*cost for j in range(len(K))];j=max(range(len(K)),key=net.__getitem__);st.write(f'With these assumptions, the best list size on this day is about **{K[j]:,} accounts**, and checking {k:,} is worth ₹{net[i]:,.0f} after costs. The starting values match the cost workbook in the milestone7 folder.')
 else:
     st.subheader('Final test: 9 and 10 September 2022, scored once')
     M=lambda v,n,q='top100':R[v][n][q];n=[('busiest accounts','Busiest accounts first'),('simple','Model without the network'),('network','First network model'),('case_focus','Final network model')]
