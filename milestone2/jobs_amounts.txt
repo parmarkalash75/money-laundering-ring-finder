@@ -1,0 +1,9 @@
+amt_net /tmp/aml/E/f.parquet rule net 1 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amt_simple /tmp/aml/E/f.parquet rule simple 1 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amtnew_net /tmp/aml/E/f.parquet rule net 1 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi,i_new,o_new,fo_n,fi_n
+amt_net /tmp/aml/E/f.parquet rule net 2 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amt_simple /tmp/aml/E/f.parquet rule simple 2 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amtnew_net /tmp/aml/E/f.parquet rule net 2 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi,i_new,o_new,fo_n,fi_n
+amt_net /tmp/aml/E/f.parquet rule net 3 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amt_simple /tmp/aml/E/f.parquet rule simple 3 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi
+amtnew_net /tmp/aml/E/f.parquet rule net 3 uout,uin,mxo,mxi,av,mn,sd,h_uout,h_uin,h_mxo,h_mxi,i_new,o_new,fo_n,fi_n

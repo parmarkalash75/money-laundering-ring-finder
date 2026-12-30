@@ -1,0 +1,9 @@
+Written before any result of this round.
+Measure used to choose: right in the top 100 without written-rule cases, second-pattern accounts and giant accounts (paid more than 192 accounts in 3 days), averaged over 5 and 6 Sept, 2 random picks each.
+Ideas, all built on the round 2 version (case_focus):
+ link   = + how suspicious today's partners' OTHER payments are, and suspicious money that arrives and leaves again in similar amounts
+ nohub  = giant accounts left out of training
+ refit  = after choosing the number of trees, train again including the stopping day (one more recent day)
+ link_refit = link and refit together
+ slow   = smaller learning steps, shallower trees, twice as many models averaged
+A new version replaces the old one only if it is at least 3 better on this measure. Otherwise round 2 stands.

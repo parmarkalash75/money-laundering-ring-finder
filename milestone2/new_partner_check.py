@@ -1,0 +1,15 @@
+"""Is 'first payment between two accounts, by ACH' a second shortcut? Practice days only, obvious cases removed."""
+import duckdb,json;c=duckdb.connect();c.execute("set threads=1")
+c.execute("""create table e as select *,day(ts) d,row_number() over(partition by fa,ta order by ts,fmt) k from '/tmp/aml/practice/t.parquet' where fa<>ta""")
+c.sql("select d,count(*) pays,sum((k=1)::int)::int newp,sum((k=1)::int*y)::int newp_l,sum((k=1 and fmt='ACH')::int)::int newach,sum((k=1 and fmt='ACH')::int*y)::int newach_l,sum((k>1 and fmt='ACH')::int)::int oldach,sum((k>1 and fmt='ACH')::int*y)::int oldach_l from e group by 1 order by 1").show(max_width=200)
+c.execute("create table f as select f.* from '/tmp/aml/E/f.parquet' f anti join '/tmp/aml/E/rule.parquet' r using(a,d)")
+c.execute("create table na as select a,d,sum(i)::int ni,sum(1-i)::int no from (select ta a,d,1 i,usd from (select *,0 usd from e) where k=1 and fmt='ACH' union all select fa,d,0,0 from e where k=1 and fmt='ACH') group by 1,2")
+print('receiver/sender of a new ACH partner payment, days 7-8, by number of such payments')
+c.sql("select ni,no,count(*) n,sum(y)::int y,round(avg(y),3) pct from na join f using(a,d) where d>=7 group by 1,2 having count(*)>=15 order by pct desc limit 14").show()
+print('received new-partner ACH, by largest amount received and inbound mix')
+c.sql("""select case when mxi<1000 then 'a <1k' when mxi<5000 then 'b 1-5k' when mxi<10000 then 'c 5-10k' when mxi<20000 then 'd 10-20k' when mxi<100000 then 'e 20-100k' else 'f >100k' end band,
+ nin=1 one_in, i_new=1 all_in_new,count(*) n,sum(y)::int y,round(avg(y),3) pct from na join f using(a,d) where d>=7 and ni>0 group by all having count(*)>=15 order by pct desc limit 14""").show()
+c.execute("create table s as select s.*,row_number() over(partition by d order by s desc) rk from '/tmp/aml/m2/rule_net_scores.parquet' s")
+print('share of top 100 / 101-500 with a new-partner ACH payment, by outcome')
+c.sql("select rk<=100 top100,y,count(*) n,sum((na.a is not null)::int)::int with_new_ach,median(ni) ni,median(no) nout from s left join na using(a,d) where rk<=500 group by 1,2 order by 1 desc,2").show()
+c.sql("select na.a is not null has_new_ach,count(*) n,sum(f.y)::int y from f left join na using(a,d) where d>=7 group by 1").show()

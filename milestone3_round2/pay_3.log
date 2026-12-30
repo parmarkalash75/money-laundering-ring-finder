@@ -1,0 +1,11 @@
+payments 3641261 laundering 3560 matched to rings 1963 of 1969
+1 average precision 0.072
+2 average precision 0.267
+3 average precision 0.46
+4 average precision 0.572
+5 average precision 0.48
+6 average precision 0.517
+7 average precision 0.592
+8 average precision 0.549
+[(0.22599999606609344, 'nw'), (0.19699999690055847, 'm0'), (0.1080000028014183, 's_f_0_ACH'), (0.05900000035762787, 't_f_0_ACH'), (0.0560000017285347, 's_h_days'), (0.039000000804662704, 's_f_1_ACH'), (0.03099999949336052, 'm2'), (0.026000000536441803, 'k')]
+3 (1096624, 20)

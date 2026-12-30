@@ -1,0 +1,58 @@
+abl_1_f0ACH /tmp/aml/E/f.parquet rule net 1 f_0_ACH
+abl_2_inew /tmp/aml/E/f.parquet rule net 1 i_new
+abl_3_fiach /tmp/aml/E/f.parquet rule net 1 fi_ach
+abl_4_mxi /tmp/aml/E/f.parquet rule net 1 mxi
+abl_5_fin /tmp/aml/E/f.parquet rule net 1 fi_n
+abl_6_hnin /tmp/aml/E/f.parquet rule net 1 h_nin
+cum_2 /tmp/aml/E/f.parquet rule net 1 f_0_ACH,i_new
+cum_3 /tmp/aml/E/f.parquet rule net 1 f_0_ACH,i_new,fi_ach
+cum_4 /tmp/aml/E/f.parquet rule net 1 f_0_ACH,i_new,fi_ach,mxi
+cum_5 /tmp/aml/E/f.parquet rule net 1 f_0_ACH,i_new,fi_ach,mxi,fi_n
+cum_6 /tmp/aml/E/f.parquet rule net 1 f_0_ACH,i_new,fi_ach,mxi,fi_n,h_nin
+grp_newness /tmp/aml/E/f.parquet rule net 1 i_new,o_new,fo_n,fi_n
+grp_allACH /tmp/aml/E/f.parquet rule net 1 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach
+grp_hours /tmp/aml/E/f.parquet rule net 1 h0,h1
+grp_loops /tmp/aml/E/f.parquet rule net 1 c2,c3,sg,gs
+grp_ACHandnew /tmp/aml/E/f.parquet rule net 1 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach,i_new,o_new,fo_n,fi_n
+abl_1_f0ACH /tmp/aml/E/f.parquet rule net 2 f_0_ACH
+abl_2_inew /tmp/aml/E/f.parquet rule net 2 i_new
+abl_3_fiach /tmp/aml/E/f.parquet rule net 2 fi_ach
+abl_4_mxi /tmp/aml/E/f.parquet rule net 2 mxi
+abl_5_fin /tmp/aml/E/f.parquet rule net 2 fi_n
+abl_6_hnin /tmp/aml/E/f.parquet rule net 2 h_nin
+cum_2 /tmp/aml/E/f.parquet rule net 2 f_0_ACH,i_new
+cum_3 /tmp/aml/E/f.parquet rule net 2 f_0_ACH,i_new,fi_ach
+cum_4 /tmp/aml/E/f.parquet rule net 2 f_0_ACH,i_new,fi_ach,mxi
+cum_5 /tmp/aml/E/f.parquet rule net 2 f_0_ACH,i_new,fi_ach,mxi,fi_n
+cum_6 /tmp/aml/E/f.parquet rule net 2 f_0_ACH,i_new,fi_ach,mxi,fi_n,h_nin
+grp_newness /tmp/aml/E/f.parquet rule net 2 i_new,o_new,fo_n,fi_n
+grp_allACH /tmp/aml/E/f.parquet rule net 2 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach
+grp_hours /tmp/aml/E/f.parquet rule net 2 h0,h1
+grp_loops /tmp/aml/E/f.parquet rule net 2 c2,c3,sg,gs
+grp_ACHandnew /tmp/aml/E/f.parquet rule net 2 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach,i_new,o_new,fo_n,fi_n
+abl_1_f0ACH /tmp/aml/E/f.parquet rule net 3 f_0_ACH
+abl_2_inew /tmp/aml/E/f.parquet rule net 3 i_new
+abl_3_fiach /tmp/aml/E/f.parquet rule net 3 fi_ach
+abl_4_mxi /tmp/aml/E/f.parquet rule net 3 mxi
+abl_5_fin /tmp/aml/E/f.parquet rule net 3 fi_n
+abl_6_hnin /tmp/aml/E/f.parquet rule net 3 h_nin
+cum_2 /tmp/aml/E/f.parquet rule net 3 f_0_ACH,i_new
+cum_3 /tmp/aml/E/f.parquet rule net 3 f_0_ACH,i_new,fi_ach
+cum_4 /tmp/aml/E/f.parquet rule net 3 f_0_ACH,i_new,fi_ach,mxi
+cum_5 /tmp/aml/E/f.parquet rule net 3 f_0_ACH,i_new,fi_ach,mxi,fi_n
+cum_6 /tmp/aml/E/f.parquet rule net 3 f_0_ACH,i_new,fi_ach,mxi,fi_n,h_nin
+grp_newness /tmp/aml/E/f.parquet rule net 3 i_new,o_new,fo_n,fi_n
+grp_allACH /tmp/aml/E/f.parquet rule net 3 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach
+grp_hours /tmp/aml/E/f.parquet rule net 3 h0,h1
+grp_loops /tmp/aml/E/f.parquet rule net 3 c2,c3,sg,gs
+grp_ACHandnew /tmp/aml/E/f.parquet rule net 3 f_0_ACH,f_1_ACH,h_acho,h_achi,fo_ach,fi_ach,i_new,o_new,fo_n,fi_n
+rule_net_nofmt /tmp/aml/E/f.parquet rule net_nofmt 1
+rule_simple_nofmt /tmp/aml/E/f.parquet rule simple_nofmt 1
+rule_net_nofmt /tmp/aml/E/f.parquet rule net_nofmt 2
+rule_simple_nofmt /tmp/aml/E/f.parquet rule simple_nofmt 2
+rule_net_nofmt /tmp/aml/E/f.parquet rule net_nofmt 3
+rule_simple_nofmt /tmp/aml/E/f.parquet rule simple_nofmt 3
+rule_net_nofmt /tmp/aml/E/f.parquet rule net_nofmt 4
+rule_simple_nofmt /tmp/aml/E/f.parquet rule simple_nofmt 4
+rule_net_nofmt /tmp/aml/E/f.parquet rule net_nofmt 5
+rule_simple_nofmt /tmp/aml/E/f.parquet rule simple_nofmt 5

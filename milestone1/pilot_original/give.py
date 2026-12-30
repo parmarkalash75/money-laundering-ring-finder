@@ -1,0 +1,5 @@
+import duckdb;c=duckdb.connect()
+c.execute("create view t as select *,day(ts) d,(fa=ta) slf,(pc<>rc) xc from '/tmp/aml/t.parquet' where ts<'2022-09-09'")
+print(c.sql("select slf,xc,fmt,count(*) n,sum(y) y from t where xc group by all order by n desc limit 12"))
+print(c.sql("""with g as (select distinct fa a,d from t where slf and xc and fmt='ACH'), l as (select fa a,d from t where y=1 union select ta,d from t where y=1)
+ select g.d,count(*) n,count(l.a) hit,(select count(*) from l l2 where l2.d=g.d) all_l from g left join l on g.a=l.a and g.d=l.d group by g.d order by 1"""))

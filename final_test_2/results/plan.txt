@@ -1,0 +1,12 @@
+2026-12-30, written before any model has touched the medium data.
+Cut-off: nothing after 16 September 2022. Daily payments fall from 3,021,866 on 16 Sept to 2,020 on 17 Sept. Same problem as the small version. Decided from payment counts alone.
+Test days: 15 and 16 September, the last two full days. Stop day: 14 September. Training days: 8 to 13 September, six days as in final test 1. Same gaps as final test 1.
+History and network features still use every day from 1 September. Training on 2 to 13 September would not fit this machine.
+Method: the frozen round 2 method. Code changes are only for memory, and must reproduce the small-data rehearsal first.
+Added before scoring: this data has about four times as many accounts and laundering cases a day, so the top 100 is easier here. Top 400 is reported beside it as the fairer match to the small version's top 100.
+Targets, unchanged: 80 of 100 in the top 100; 25% fewer checks to catch 80% than no network; 65% of ring members recovered with at most 2 wrong per case.
+Changed 2026-12-30, before any account in this data was ranked or any result measured: training days are 2 to 13 September, not 8 to 13.
+Why: the short window made the payment model mark 963,313 payments on 1-2 Sept as suspicious (about 25,000 a day later), because it never saw the opening days, when every partner looks new.
+Found from counts of suspicious payments, without looking at laundering on the test days. The full window is what the frozen method has always used, and it does fit in memory (11.2 GB measured on training rows).
+On small practice days, 2 picks: short window 78.0 harder top 100; payment model from 2 Sept 81.0. After the fix 1-2 Sept show about 34,000 and 30,000.
+Everything else is unchanged: cut-off, stop day, test days, targets.

@@ -1,0 +1,4 @@
+2026-12-30T11:06:17Z final test 1 started. Approved by Kalash on the decision card, 2026-12-30 11:05 UTC.
+exit 125
+2026-12-30T11:15:39Z run stopped: out of memory in pick 4. No scores had been viewed. Finishing picks 4 and 5 with the same frozen scripts, two at a time instead of four. Nothing else changed.
+2026-12-30T11:23:34Z report written, exit 0

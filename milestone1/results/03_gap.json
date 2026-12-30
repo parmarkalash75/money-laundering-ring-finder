@@ -1,0 +1,98 @@
+[
+ {
+  "d": 1,
+  "accounts": 437065,
+  "laundering": 504,
+  "removed": 4427,
+  "removed_l": 55,
+  "rule_flags": 1013,
+  "rule_l": 52,
+  "gap": 3414,
+  "gap_l": 3,
+  "removed_no_own_conversion": 102
+ },
+ {
+  "d": 2,
+  "accounts": 353448,
+  "laundering": 656,
+  "removed": 5498,
+  "removed_l": 98,
+  "rule_flags": 681,
+  "rule_l": 89,
+  "gap": 4817,
+  "gap_l": 9,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 3,
+  "accounts": 147077,
+  "laundering": 646,
+  "removed": 1578,
+  "removed_l": 113,
+  "rule_flags": 118,
+  "rule_l": 111,
+  "gap": 1460,
+  "gap_l": 2,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 4,
+  "accounts": 147157,
+  "laundering": 649,
+  "removed": 1599,
+  "removed_l": 134,
+  "rule_flags": 148,
+  "rule_l": 132,
+  "gap": 1451,
+  "gap_l": 2,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 5,
+  "accounts": 225040,
+  "laundering": 715,
+  "removed": 3579,
+  "removed_l": 156,
+  "rule_flags": 180,
+  "rule_l": 150,
+  "gap": 3399,
+  "gap_l": 6,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 6,
+  "accounts": 224616,
+  "laundering": 833,
+  "removed": 3577,
+  "removed_l": 182,
+  "rule_flags": 207,
+  "rule_l": 178,
+  "gap": 3370,
+  "gap_l": 4,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 7,
+  "accounts": 225074,
+  "laundering": 769,
+  "removed": 3566,
+  "removed_l": 173,
+  "rule_flags": 198,
+  "rule_l": 170,
+  "gap": 3368,
+  "gap_l": 3,
+  "removed_no_own_conversion": 0
+ },
+ {
+  "d": 8,
+  "accounts": 225170,
+  "laundering": 860,
+  "removed": 3583,
+  "removed_l": 178,
+  "rule_flags": 208,
+  "rule_l": 175,
+  "gap": 3375,
+  "gap_l": 3,
+  "removed_no_own_conversion": 0
+ }
+]

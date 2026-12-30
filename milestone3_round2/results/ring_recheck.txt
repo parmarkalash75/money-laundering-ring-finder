@@ -1,0 +1,2 @@
+rings from new top 100: recovered 0.871 per ring 0.848 wrong/case 1.145 size 12.3 ring-days 120
+starts by ring shape Counter({'SCATTER-GATHER': 66, 'GATHER-SCATTER': 47, 'STACK': 36, 'FAN-OUT': 32, 'CYCLE': 15, 'FAN-IN': 11, 'RANDOM': 9})

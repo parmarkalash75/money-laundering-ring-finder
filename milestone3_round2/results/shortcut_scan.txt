@@ -1,0 +1,7 @@
+top100 right 83.5 | with a first-time ACH payment 0.74
+[('(-inf, 0.01]', 52, 45), ('(0.01, 1000]', 46, 41), ('(1000, 3000]', 42, 38), ('(3000, 4000]', 23, 15), ('(4000, 5000]', 22, 14), ('(20000, 22000]', 1, 0), ('(50000, inf]', 14, 14)]
+all harder accounts, same bands, laundering rate [('(-inf, 0.01]', 425799, 281, 0.001), ('(0.01, 1000]', 3866, 106, 0.027), ('(1000, 3000]', 8234, 176, 0.021), ('(3000, 4000]', 4194, 103, 0.025), ('(4000, 5000]', 5099, 112, 0.022), ('(20000, 22000]', 81, 2, 0.025), ('(22000, 25000]', 117, 4, 0.034), ('(25000, 50000]', 834, 22, 0.026), ('(50000, inf]', 392, 28, 0.071)]
+case size of right flags: quartiles 3.0 7.0 18.0
+history: right flags with suspicious payment on an earlier day 0.3532934131736527
+best short rules without model scores (right share, accounts in 2 days, right): [(0.9, 30, 27), (0.3, 33, 10), (0.18, 537, 98), (0.07, 159, 11), (0.06, 2272, 131), (0.05, 2353, 110)]
+95% ranges, top 100 harder: {'current': [67.5, 83.5], 'case_focus': [76.0, 91.01249999999999], 'no network': [31.0, 45.51249999999999]} gain over current [2.0, 12.5] gain over no network [37.0, 52.51249999999999]

@@ -1,0 +1,17 @@
+noamount           cut 0.7 recovered 0.674 wrong/case 0.16 size 9.6
+noamount           cut 0.5 recovered 0.709 wrong/case 0.32 size 10.5
+noamount           cut 0.3 recovered 0.727 wrong/case 0.64 size 11.3
+noamount           cut 0.2 recovered 0.743 wrong/case 0.94 size 12.1
+noamount           cut 0.1 recovered 0.748 wrong/case 2.07 size 13.6
+rule_first_ACH     cut 0.5 recovered 0.647 wrong/case 18.68 size 28.8
+rule_ACH_5k_20k    cut 0.5 recovered 0.566 wrong/case 0.56 size 8.5
+notype_noamount    cut 0.7 recovered 0.613 wrong/case 0.04 size 8.7
+notype_noamount    cut 0.5 recovered 0.675 wrong/case 0.17 size 9.7
+notype_noamount    cut 0.3 recovered 0.721 wrong/case 0.73 size 11.2
+notype_noamount    cut 0.2 recovered 0.732 wrong/case 1.31 size 12.0
+notype_noamount    cut 0.1 recovered 0.738 wrong/case 3.00 size 14.5
+notype             cut 0.7 recovered 0.692 wrong/case 0.14 size 10.1
+notype             cut 0.5 recovered 0.721 wrong/case 0.24 size 10.8
+notype             cut 0.3 recovered 0.732 wrong/case 0.78 size 11.7
+notype             cut 0.2 recovered 0.740 wrong/case 1.50 size 13.0
+notype             cut 0.1 recovered 0.751 wrong/case 3.24 size 15.5

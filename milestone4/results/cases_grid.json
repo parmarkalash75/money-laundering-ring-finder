@@ -1,0 +1,370 @@
+{
+ "all direct partners so far": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.256,
+  "members_recovered_rings5plus": 0.191,
+  "pairs5": 195.0,
+  "whole_ring": 0.116,
+  "median_size": 6.0,
+  "mean_size": 189.89,
+  "wrong_per_case": 182.485,
+  "share_laundering": 0.45,
+  "by_shape": {
+   "RANDOM": [
+    0.38,
+    4
+   ],
+   "BIPARTITE": [
+    0.13,
+    16
+   ],
+   "CYCLE": [
+    0.52,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.22,
+    42
+   ],
+   "FAN-OUT": [
+    0.26,
+    30
+   ],
+   "STACK": [
+    0.08,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.24,
+    56
+   ]
+  }
+ },
+ "grow cut 0.7, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.694,
+  "members_recovered_rings5plus": 0.663,
+  "pairs5": 195.0,
+  "whole_ring": 0.421,
+  "median_size": 9.0,
+  "mean_size": 10.09,
+  "wrong_per_case": 0.125,
+  "share_laundering": 0.989,
+  "by_shape": {
+   "RANDOM": [
+    0.75,
+    4
+   ],
+   "BIPARTITE": [
+    0.25,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.86,
+    42
+   ],
+   "FAN-OUT": [
+    0.95,
+    30
+   ],
+   "STACK": [
+    0.09,
+    46
+   ],
+   "FAN-IN": [
+    0.9,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.95,
+    56
+   ]
+  }
+ },
+ "grow cut 0.5, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.717,
+  "members_recovered_rings5plus": 0.689,
+  "pairs5": 195.0,
+  "whole_ring": 0.505,
+  "median_size": 9.0,
+  "mean_size": 10.78,
+  "wrong_per_case": 0.295,
+  "share_laundering": 0.973,
+  "by_shape": {
+   "RANDOM": [
+    0.77,
+    4
+   ],
+   "BIPARTITE": [
+    0.3,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.92,
+    42
+   ],
+   "FAN-OUT": [
+    0.96,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    0.97,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.96,
+    56
+   ]
+  }
+ },
+ "grow cut 0.3, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.737,
+  "members_recovered_rings5plus": 0.708,
+  "pairs5": 195.0,
+  "whole_ring": 0.565,
+  "median_size": 9.0,
+  "mean_size": 11.645,
+  "wrong_per_case": 0.555,
+  "share_laundering": 0.945,
+  "by_shape": {
+   "RANDOM": [
+    0.86,
+    4
+   ],
+   "BIPARTITE": [
+    0.32,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.96,
+    42
+   ],
+   "FAN-OUT": [
+    1.0,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.97,
+    56
+   ]
+  }
+ },
+ "grow cut 0.2, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.744,
+  "members_recovered_rings5plus": 0.716,
+  "pairs5": 195.0,
+  "whole_ring": 0.639,
+  "median_size": 9.0,
+  "mean_size": 12.335,
+  "wrong_per_case": 0.965,
+  "share_laundering": 0.902,
+  "by_shape": {
+   "RANDOM": [
+    1.0,
+    4
+   ],
+   "BIPARTITE": [
+    0.32,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.97,
+    42
+   ],
+   "FAN-OUT": [
+    1.0,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.97,
+    56
+   ]
+  }
+ },
+ "grow cut 0.1, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.752,
+  "members_recovered_rings5plus": 0.725,
+  "pairs5": 195.0,
+  "whole_ring": 0.694,
+  "median_size": 10.5,
+  "mean_size": 14.055,
+  "wrong_per_case": 2.375,
+  "share_laundering": 0.857,
+  "by_shape": {
+   "RANDOM": [
+    1.0,
+    4
+   ],
+   "BIPARTITE": [
+    0.32,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    0.99,
+    42
+   ],
+   "FAN-OUT": [
+    1.0,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.99,
+    56
+   ]
+  }
+ },
+ "grow cut 0.05, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.755,
+  "members_recovered_rings5plus": 0.728,
+  "pairs5": 195.0,
+  "whole_ring": 0.727,
+  "median_size": 12.0,
+  "mean_size": 15.775,
+  "wrong_per_case": 3.805,
+  "share_laundering": 0.794,
+  "by_shape": {
+   "RANDOM": [
+    1.0,
+    4
+   ],
+   "BIPARTITE": [
+    0.32,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    1.0,
+    42
+   ],
+   "FAN-OUT": [
+    1.0,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.99,
+    56
+   ]
+  }
+ },
+ "grow cut 0.02, max 50": {
+  "seeds_in_active_ring": 193.0,
+  "pairs": 216.0,
+  "members_recovered": 0.755,
+  "members_recovered_rings5plus": 0.728,
+  "pairs5": 195.0,
+  "whole_ring": 0.727,
+  "median_size": 14.0,
+  "mean_size": 19.205,
+  "wrong_per_case": 6.535,
+  "share_laundering": 0.722,
+  "by_shape": {
+   "RANDOM": [
+    1.0,
+    4
+   ],
+   "BIPARTITE": [
+    0.32,
+    16
+   ],
+   "CYCLE": [
+    0.96,
+    9
+   ],
+   "GATHER-SCATTER": [
+    1.0,
+    42
+   ],
+   "FAN-OUT": [
+    1.0,
+    30
+   ],
+   "STACK": [
+    0.1,
+    46
+   ],
+   "FAN-IN": [
+    1.0,
+    13
+   ],
+   "SCATTER-GATHER": [
+    0.99,
+    56
+   ]
+  }
+ }
+}

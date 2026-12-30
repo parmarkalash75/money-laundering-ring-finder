@@ -1,0 +1,5 @@
+2026-12-30T11:41:10Z final test 2 started. Approved by Kalash on the decision card, 2026-12-30 11:40 UTC.
+2026-12-30T11:58:11Z paused during case features, before any account was ranked or any result measured. Reason: payment model trained on 8-13 Sept only marks 963,313 payments on 1-2 Sept as suspicious (p>=.05), about 25,000 on most later days. Cause: my memory-saving training window, not the frozen method, which trains from 2 Sept.
+2026-12-30T12:09:47Z started with training days 2-13 Sept. Approved by Kalash on the decision card, 2026-12-30 12:09 UTC.
+2026-12-30T13:53:00Z stopped just after pick 4 finished and restarted at pick 5, only because the background time limit was near.
+2026-12-30T14:25:47Z exit 0
